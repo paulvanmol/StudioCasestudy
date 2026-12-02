@@ -36,6 +36,7 @@ StudioCasestudy/
 │   ├── 07-cloud-data-gcs-bigquery.md
 │   └── 08-git-integration.md
 ├── programs/                         <- helper programs used in the demos
+│   ├── 00_git_clone.sas
 │   ├── 00_setup_paths.sas
 │   ├── 05a_check_encoding.sas
 │   ├── 05b_create_legacy_wlatin1.sas
